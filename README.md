@@ -1,1 +1,2 @@
 # Por-gastos-imputados
+Hablar de financiamiento por medio de gastos, puede parecer un contrasentido, si no se especifica claramente la condición requerida para que esto suceda. Se ha dicho anteriormente que el financiamiento lo constituyen las utilidades de la empresa, o mejor las utilidades generadas en el curso de sus operaciones que queden retenidas. También se especificó que las utilidades contables reflejan un hecho económico cierto, pero que adquieren diferente matiz cuando la mención se hace a lo que se denomina “utilidades financieras”.
